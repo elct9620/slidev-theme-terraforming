@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@slidev/types':
-        specifier: ^53.3.1
-        version: 53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.164.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.6.0)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^53.5.2
+        version: 53.5.2(@nuxt/kit@3.21.11)(@oxc-project/types@0.164.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(katex@0.19.1)(mermaid@12.4.1)(monaco-editor@0.58.0)(rolldown@1.6.0)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@antfu/eslint-config':
         specifier: ^10.0.0
@@ -897,15 +897,6 @@ packages:
       vue:
         optional: true
 
-  '@shikijs/markdown-it@4.6.1':
-    resolution: {integrity: sha512-cvutVWInTFaUjpxyg+LsOKQfkvhyJTgW2YZUiOvaMkt+zZGegV4LoXf7hGt1TNfGMWa1P4sgE61TkmmR2UGU9Q==}
-    engines: {node: '>=20'}
-    peerDependencies:
-      markdown-it-async: ^2.2.0
-    peerDependenciesMeta:
-      markdown-it-async:
-        optional: true
-
   '@shikijs/monaco@4.6.1':
     resolution: {integrity: sha512-87p7o/LEJqwBNFjg3GhSk/JLrrlWyfJ1oAQDwcgP/MGEpicZUGjEh0f9VW2D8HL4dUVyAzy+itXGAW6/kx5wFw==}
     engines: {node: '>=20'}
@@ -1020,10 +1011,6 @@ packages:
 
   '@slidev/rough-notation@0.1.0':
     resolution: {integrity: sha512-a/CbVmjuoO3E4JbUr2HOTsXndbcrdLWOM+ajbSQIY3gmLFzhjeXHGksGcp1NZ08pJjLZyTCxfz1C7v/ltJqycA==}
-
-  '@slidev/types@53.3.1':
-    resolution: {integrity: sha512-TrCEY5xULIfFR9BrJGs0DT6CmxrFqF2TGnvjKsuUIPCXX6nWe3SnKL98oXZlSbBvJJlrXlrmvKKMJTUxSd7mSQ==}
-    engines: {node: '>=22.12.0'}
 
   '@slidev/types@53.5.2':
     resolution: {integrity: sha512-X40vOjvLwKYtPZ281pLU/fJnsq4jNLPsz0InOWeNs8CsBXFumiUOPHVLoG1SXgsyvMGSsYBNoUdaqbOcSo/4WA==}
@@ -5178,11 +5165,6 @@ snapshots:
       shiki: 4.6.1
       vue: 3.5.48(typescript@6.0.3)
 
-  '@shikijs/markdown-it@4.6.1':
-    dependencies:
-      markdown-it: 15.0.3
-      shiki: 4.6.1
-
   '@shikijs/monaco@4.6.1':
     dependencies:
       '@shikijs/core': 4.6.1
@@ -5894,57 +5876,6 @@ snapshots:
   '@slidev/rough-notation@0.1.0':
     dependencies:
       roughjs: 4.6.6
-
-  '@slidev/types@53.3.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.164.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(rolldown@1.6.0)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))':
-    dependencies:
-      '@antfu/utils': 9.3.0
-      '@shikijs/markdown-it': 4.6.1
-      '@vitejs/plugin-vue': 6.1.2(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))
-      '@vitejs/plugin-vue-jsx': 5.1.7(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))
-      katex: 0.19.1
-      mermaid: 12.4.1
-      monaco-editor: 0.58.0
-      shiki: 4.6.1
-      unocss: 66.14.0(@oxc-project/types@0.164.0)(cac@7.1.0)(rolldown@1.6.0)(srvx@1.0.8)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
-      unplugin-icons: 24.0.1(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
-      unplugin-vue-markdown: 32.1.1(rolldown@1.6.0)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
-      vite-plugin-inspect: 12.1.0(@nuxt/kit@3.21.11)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
-      vite-plugin-remote-assets: 2.1.0(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
-      vite-plugin-static-copy: 4.1.1(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))
-      vite-plugin-vue-server-ref: 1.0.0(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))
-      vue: 3.5.48(typescript@6.0.3)
-      vue-router: 5.7.1(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))
-    transitivePeerDependencies:
-      - '@devframes/agentic'
-      - '@farmfe/core'
-      - '@nuxt/kit'
-      - '@oxc-project/types'
-      - '@pinia/colada'
-      - '@rsbuild/core'
-      - '@rspack/core'
-      - '@svgr/core'
-      - '@svgx/core'
-      - '@unocss/astro'
-      - '@unocss/postcss'
-      - '@unocss/webpack'
-      - '@vue/compiler-sfc'
-      - '@vue/compiler-vapor'
-      - bun-types-no-globals
-      - cac
-      - crossws
-      - esbuild
-      - markdown-it-async
-      - ocache
-      - pinia
-      - rolldown
-      - rollup
-      - srvx
-      - supports-color
-      - svelte
-      - typescript
-      - unloader
-      - vite
-      - webpack
 
   '@slidev/types@53.5.2(@nuxt/kit@3.21.11)(@oxc-project/types@0.164.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(katex@0.19.1)(mermaid@12.4.1)(monaco-editor@0.58.0)(rolldown@1.6.0)(srvx@1.0.8)(typescript@6.0.3)(vite@8.4.6(@types/node@26.5.0)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
